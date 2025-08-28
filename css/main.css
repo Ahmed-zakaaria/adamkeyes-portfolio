@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+:root {
+  --color-primary: #151515;
+  --color-secondary: #4EE1A0;
+  --color-accent: #242424;
+  --color-text1: #868585;
+  --color-text2: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--color-text2);
+}
+
+body {
+  background-color: var(--color-primary);
+}
+
+header {
+  h2 {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: clamp(40px, 6vw, 88px);
+    line-height: clamp(40px, 6vw, 88px);
+    letter-spacing: -2.5px;
+
+    span {
+      border-bottom: 4px solid var(--color-secondary);
+    }
+  }
+
+  p {
+    font-family: Space Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: clamp(1rem, 0.9995rem + 0.8071vw, 1.625rem);
+    line-height: clamp(1.125rem, 1.1245rem + 0.8071vw, 1.75rem);
+    letter-spacing: 0px;
+    color: var(--color-text1);
+
+  }
+
+  a {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 2.29px;
+    text-decoration: none;
+
+    span {
+      border-bottom: 5px solid var(--color-secondary);
+
+    }
+  }
+}
+
+header .container h1 {
+  font-family: Space Grotesk;
+  font-weight: 700;
+  font-size: 2rem;
+  text-transform: capitalize;
+}
+
+header .container img {
+  width: 24px;
+
+  @media screen and (max-width: 1024px) {
+    width: 18px;
+  }
+}
+
+header section {
+  .profile {
+    margin-top: -13%;
+
+    @media screen and (max-width: 787px) {
+      margin-top: -18%;
+    }
+  }
+}
+
+
+/* Start project section */
+.project {
+  h2 {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: clamp(4.5rem, 4.4992rem + 1.2914vw, 5.5rem);
+    line-height: clamp(4.5rem, 4.4992rem + 1.2914vw, 5.5rem);
+    letter-spacing: -2.5px;
+
+  }
+
+  h3 {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+  }
+
+  p {
+    font-family: Space Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+  }
+
+  a {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 2.29px;
+    text-decoration: none;
+
+    span {
+      border-bottom: 5px solid var(--color-secondary);
+
+    }
+  }
+}
+
+/* End project section */
+/* Start footer */
+footer {
+  background-color: var(--color-accent);
+  margin-top: 1rem;
+
+  h2 {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: clamp(40px, 6vw, 88px);
+    line-height: clamp(40px, 6vw, 88px);
+    letter-spacing: -2.5px;
+  }
+
+  p {
+    font-family: Space Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: clamp(.75rem, 0.9995rem + 0.8071vw, 1rem);
+    line-height: clamp(1.125rem, 1.1245rem + 0.8071vw, 1.75rem);
+    letter-spacing: 0px;
+    color: var(--color-text1);
+  }
+
+  a {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 2.29px;
+    text-decoration: none;
+
+    span {
+      border-bottom: 5px solid var(--color-secondary);
+
+    }
+  }
+
+  h1 {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-size: 2rem;
+    text-transform: capitalize;
+  }
+}
+
+/* End footer */
